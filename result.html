@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>🎉 Quiz Complete!</h1>
+        <p>Your Final Score:</p>
+        <div id="score-display">0 / 0</div>
+        <button onclick="location.href='index.html'">Try Again</button>
+    </div>
+    <script>
+        // Retrieve score from storage
+        const score = localStorage.getItem('quizScore');
+        const total = localStorage.getItem('totalQuestions');
+        document.getElementById('score-display').innerText = `${score} / ${total}`;
+    </script>
+</body>
+</html>
